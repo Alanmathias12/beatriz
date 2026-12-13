@@ -1,0 +1,1 @@
+Abra o index.html (ou suba a pasta inteira em Netlify/Vercel/GitHub Pages). Troque a música em assets/musica.mp3 e a capa em assets/capa.jpg.
